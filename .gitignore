@@ -1,0 +1,17 @@
+# Ignorar archivos objeto compilados
+*.o
+
+# Ignorar archivos ejecutables genéricos y específicos
+*.exe
+*.out
+*.elf
+*.bin
+calculadora
+
+# Ignorar archivos temporales generados (por si acaso pruebas el de julia)
+*.txt
+*.png
+
+# Ignorar archivos del sistema operativo
+.DS_Store
+Thumbs.db
